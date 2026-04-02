@@ -214,6 +214,4 @@ For issues or questions:
 3. Review error messages in the Streamlit terminal output
 4. Verify Python version is 3.7+
 
----
 
-**Happy Learning! 🎓**
